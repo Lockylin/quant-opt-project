@@ -1,0 +1,411 @@
+{
+  "exp1": {
+    "cond_records": [
+      {
+        "n": 10,
+        "sample_cond": 104.36125660833004,
+        "lw_cond": 58.61959290905843,
+        "lw_delta": 0.037237423437221986,
+        "factor_cond": 71.27690115758338
+      },
+      {
+        "n": 30,
+        "sample_cond": 640.0143328797672,
+        "lw_cond": 253.7845052855668,
+        "lw_delta": 0.03343993729686202,
+        "factor_cond": 216.96071226203017
+      },
+      {
+        "n": 60,
+        "sample_cond": 1639.535053046306,
+        "lw_cond": 546.0555781295487,
+        "lw_delta": 0.030985666791497397,
+        "factor_cond": 404.99079236376076
+      },
+      {
+        "n": 90,
+        "sample_cond": 3383.019036162988,
+        "lw_cond": 811.3572258702401,
+        "lw_delta": 0.03312305866411531,
+        "factor_cond": 528.7690814596154
+      },
+      {
+        "n": 120,
+        "sample_cond": 5823.00943568112,
+        "lw_cond": 929.0627554637317,
+        "lw_delta": 0.0380744366651683,
+        "factor_cond": 636.5384475559089
+      }
+    ],
+    "ill_summary": [
+      {
+        "method": "GD (Armijo)",
+        "nit": 1500,
+        "nfev": 3028,
+        "nhev": 0,
+        "time_ms": 42.19,
+        "grad_norm": 1.9989066728232086e-08,
+        "fun_gap": 8.881784197001252e-16,
+        "converged": false
+      },
+      {
+        "method": "L-BFGS (m=10)",
+        "nit": 51,
+        "nfev": 58,
+        "nhev": 0,
+        "time_ms": 3.06,
+        "grad_norm": 5.043518713776507e-09,
+        "fun_gap": 4.440892098500626e-16,
+        "converged": true
+      },
+      {
+        "method": "BFGS",
+        "nit": 42,
+        "nfev": 55,
+        "nhev": 0,
+        "time_ms": 4.3,
+        "grad_norm": 8.25093438017177e-09,
+        "fun_gap": 0.0,
+        "converged": true
+      },
+      {
+        "method": "Damped Newton",
+        "nit": 6,
+        "nfev": 7,
+        "nhev": 6,
+        "time_ms": 0.76,
+        "grad_norm": 5.170488481809343e-10,
+        "fun_gap": 0.0,
+        "converged": true
+      },
+      {
+        "method": "Trust-Region (Steihaug)",
+        "nit": 8,
+        "nfev": 9,
+        "nhev": 8,
+        "time_ms": 0.83,
+        "grad_norm": 1.383927195064416e-09,
+        "fun_gap": 0.0,
+        "converged": true
+      }
+    ],
+    "ill_cond": 2725.1673041546455,
+    "well_summary": [
+      {
+        "method": "GD (Armijo)",
+        "nit": 315,
+        "nfev": 630,
+        "nhev": 0,
+        "time_ms": 9.35,
+        "grad_norm": 9.07831652213753e-09,
+        "fun_gap": 4.440892098500626e-16,
+        "converged": true
+      },
+      {
+        "method": "L-BFGS (m=10)",
+        "nit": 50,
+        "nfev": 56,
+        "nhev": 0,
+        "time_ms": 2.82,
+        "grad_norm": 9.531089861791742e-09,
+        "fun_gap": 8.881784197001252e-16,
+        "converged": true
+      },
+      {
+        "method": "BFGS",
+        "nit": 400,
+        "nfev": 7611,
+        "nhev": 0,
+        "time_ms": 67.98,
+        "grad_norm": 1.2300669094411631e-08,
+        "fun_gap": 4.440892098500626e-16,
+        "converged": false
+      },
+      {
+        "method": "Damped Newton",
+        "nit": 6,
+        "nfev": 7,
+        "nhev": 6,
+        "time_ms": 0.75,
+        "grad_norm": 3.881768795288565e-10,
+        "fun_gap": 0.0,
+        "converged": true
+      },
+      {
+        "method": "Trust-Region (Steihaug)",
+        "nit": 8,
+        "nfev": 9,
+        "nhev": 8,
+        "time_ms": 0.82,
+        "grad_norm": 6.746889158470992e-10,
+        "fun_gap": 4.440892098500626e-16,
+        "converged": true
+      }
+    ],
+    "well_cond": 718.3437222047804,
+    "scale_records": [
+      {
+        "n": 10,
+        "method": "GD",
+        "nit": 170,
+        "time_ms": 4.341899999417365
+      },
+      {
+        "n": 10,
+        "method": "L-BFGS",
+        "nit": 21,
+        "time_ms": 1.0740999932750128
+      },
+      {
+        "n": 10,
+        "method": "BFGS",
+        "nit": 26,
+        "time_ms": 0.913200005015824
+      },
+      {
+        "n": 10,
+        "method": "Newton",
+        "nit": 5,
+        "time_ms": 0.2496999950380996
+      },
+      {
+        "n": 10,
+        "method": "Trust-Region",
+        "nit": 7,
+        "time_ms": 0.5037999944761395
+      },
+      {
+        "n": 30,
+        "method": "GD",
+        "nit": 319,
+        "time_ms": 8.216400005039759
+      },
+      {
+        "n": 30,
+        "method": "L-BFGS",
+        "nit": 42,
+        "time_ms": 2.303199995367322
+      },
+      {
+        "n": 30,
+        "method": "BFGS",
+        "nit": 33,
+        "time_ms": 1.543300000776071
+      },
+      {
+        "n": 30,
+        "method": "Newton",
+        "nit": 6,
+        "time_ms": 0.37680000241380185
+      },
+      {
+        "n": 30,
+        "method": "Trust-Region",
+        "nit": 8,
+        "time_ms": 0.7742999951005913
+      },
+      {
+        "n": 60,
+        "method": "GD",
+        "nit": 312,
+        "time_ms": 8.610000004409812
+      },
+      {
+        "n": 60,
+        "method": "L-BFGS",
+        "nit": 45,
+        "time_ms": 2.6874000031966716
+      },
+      {
+        "n": 60,
+        "method": "BFGS",
+        "nit": 35,
+        "time_ms": 2.2653000050922856
+      },
+      {
+        "n": 60,
+        "method": "Newton",
+        "nit": 6,
+        "time_ms": 0.5526000022655353
+      },
+      {
+        "n": 60,
+        "method": "Trust-Region",
+        "nit": 8,
+        "time_ms": 0.702199999068398
+      },
+      {
+        "n": 90,
+        "method": "GD",
+        "nit": 296,
+        "time_ms": 8.13170000037644
+      },
+      {
+        "n": 90,
+        "method": "L-BFGS",
+        "nit": 52,
+        "time_ms": 3.239599995140452
+      },
+      {
+        "n": 90,
+        "method": "BFGS",
+        "nit": 42,
+        "time_ms": 6.926699999894481
+      },
+      {
+        "n": 90,
+        "method": "Newton",
+        "nit": 6,
+        "time_ms": 0.8321999994223006
+      },
+      {
+        "n": 90,
+        "method": "Trust-Region",
+        "nit": 8,
+        "time_ms": 0.7748999996692874
+      },
+      {
+        "n": 120,
+        "method": "GD",
+        "nit": 340,
+        "time_ms": 9.725999996589962
+      },
+      {
+        "n": 120,
+        "method": "L-BFGS",
+        "nit": 58,
+        "time_ms": 3.6947999979020096
+      },
+      {
+        "n": 120,
+        "method": "BFGS",
+        "nit": 50,
+        "time_ms": 13.331299996934831
+      },
+      {
+        "n": 120,
+        "method": "Newton",
+        "nit": 6,
+        "time_ms": 61.49789999471977
+      },
+      {
+        "n": 120,
+        "method": "Trust-Region",
+        "nit": 8,
+        "time_ms": 0.9075999987544492
+      }
+    ]
+  },
+  "exp2": {
+    "n_assets": 50,
+    "slsqp_fun": -0.06499782384733514,
+    "alm_summary": [
+      {
+        "inner_method": "gd",
+        "outer_iters": 35,
+        "total_inner_iters": 21000,
+        "time_ms": 832.9,
+        "max_kkt": 0.009768405503277719,
+        "obj_diff_vs_slsqp": 0.0002370962880315769,
+        "weight_l2_diff": 0.054909139837802615,
+        "converged": false
+      },
+      {
+        "inner_method": "lbfgs",
+        "outer_iters": 5,
+        "total_inner_iters": 340,
+        "time_ms": 23.53,
+        "max_kkt": 6.058476613796615e-07,
+        "obj_diff_vs_slsqp": 1.5524879617978549e-07,
+        "weight_l2_diff": 9.942320536030477e-06,
+        "converged": true
+      },
+      {
+        "inner_method": "bfgs",
+        "outer_iters": 5,
+        "total_inner_iters": 107,
+        "time_ms": 9.66,
+        "max_kkt": 5.301254055048546e-07,
+        "obj_diff_vs_slsqp": 2.1566778918291618e-10,
+        "weight_l2_diff": 5.589425946352263e-06,
+        "converged": true
+      },
+      {
+        "inner_method": "newton",
+        "outer_iters": 5,
+        "total_inner_iters": 20,
+        "time_ms": 2.72,
+        "max_kkt": 1.9093535910531646e-07,
+        "obj_diff_vs_slsqp": 7.948975405680514e-08,
+        "weight_l2_diff": 4.33393392888296e-06,
+        "converged": true
+      },
+      {
+        "inner_method": "trust_region",
+        "outer_iters": 5,
+        "total_inner_iters": 66,
+        "time_ms": 9.15,
+        "max_kkt": 1.803313256972841e-08,
+        "obj_diff_vs_slsqp": 5.719982876239982e-09,
+        "weight_l2_diff": 2.608106418068539e-06,
+        "converged": true
+      }
+    ],
+    "eq_point": {
+      "vol": 0.17398840480245675,
+      "ret": 0.2176720230112217
+    },
+    "rp_point": {
+      "vol": 0.19599126829390592,
+      "vol_actual": 0.12389158960243293,
+      "ret": 0.19599126829390592
+    }
+  },
+  "exp3": {
+    "backtest_start": "2020-01-15",
+    "backtest_end": "2026-12-04",
+    "n_days": 1669,
+    "strategies": [
+      {
+        "name": "1/N 等权组合",
+        "Annual Return": 0.07044665823011176,
+        "Annual Vol": 0.128537835286736,
+        "Sharpe": 0.3924654411487309,
+        "Sortino": 0.3757895371967598,
+        "Max Drawdown": -0.1666063408202162,
+        "Calmar": 0.4228329959309909,
+        "Avg Rebalance Turnover": 0.02288306767220484
+      },
+      {
+        "name": "最小方差 (ALM-KKT)",
+        "Annual Return": 0.06271964471093971,
+        "Annual Vol": 0.03783519439363569,
+        "Sharpe": 1.129098063207669,
+        "Sortino": 1.0581329439892744,
+        "Max Drawdown": -0.04318694555682023,
+        "Calmar": 1.4522824872720088,
+        "Avg Rebalance Turnover": 0.028348239626050202
+      },
+      {
+        "name": "均值-方差 (ALM-KKT)",
+        "Annual Return": 0.11562546618041414,
+        "Annual Vol": 0.1463381423282104,
+        "Sharpe": 0.6534555151448024,
+        "Sortino": 0.5860389207421802,
+        "Max Drawdown": -0.177893052253551,
+        "Calmar": 0.6499717932525725,
+        "Avg Rebalance Turnover": 0.18070200757074645
+      },
+      {
+        "name": "风险平价 (Trust-Region)",
+        "Annual Return": 0.06574914572450541,
+        "Annual Vol": 0.048921722339667364,
+        "Sharpe": 0.9351499402834899,
+        "Sortino": 0.8668241153387464,
+        "Max Drawdown": -0.04963352581286029,
+        "Calmar": 1.3246922246146269,
+        "Avg Rebalance Turnover": 0.02356498078287971
+      }
+    ]
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "backtest_start": "2020-01-15",
+  "backtest_end": "2026-12-04",
+  "n_days": 1669,
+  "strategies": [
+    {
+      "name": "1/N 等权组合",
+      "Annual Return": 0.07044665823011176,
+      "Annual Vol": 0.128537835286736,
+      "Sharpe": 0.3924654411487309,
+      "Sortino": 0.3757895371967598,
+      "Max Drawdown": -0.1666063408202162,
+      "Calmar": 0.4228329959309909,
+      "Avg Rebalance Turnover": 0.02288306767220484
+    },
+    {
+      "name": "最小方差 (ALM-KKT)",
+      "Annual Return": 0.06271964471093971,
+      "Annual Vol": 0.03783519439363569,
+      "Sharpe": 1.129098063207669,
+      "Sortino": 1.0581329439892744,
+      "Max Drawdown": -0.04318694555682023,
+      "Calmar": 1.4522824872720088,
+      "Avg Rebalance Turnover": 0.028348239626050202
+    },
+    {
+      "name": "均值-方差 (ALM-KKT)",
+      "Annual Return": 0.11562546618041414,
+      "Annual Vol": 0.1463381423282104,
+      "Sharpe": 0.6534555151448024,
+      "Sortino": 0.5860389207421802,
+      "Max Drawdown": -0.177893052253551,
+      "Calmar": 0.6499717932525725,
+      "Avg Rebalance Turnover": 0.18070200757074645
+    },
+    {
+      "name": "风险平价 (Trust-Region)",
+      "Annual Return": 0.06574914572450541,
+      "Annual Vol": 0.048921722339667364,
+      "Sharpe": 0.9351499402834899,
+      "Sortino": 0.8668241153387464,
+      "Max Drawdown": -0.04963352581286029,
+      "Calmar": 1.3246922246146269,
+      "Avg Rebalance Turnover": 0.02356498078287971
+    }
+  ]
+}
