@@ -26,9 +26,3 @@ python tests\test_solvers.py
 # 2. 一键运行全部数值实验与回测并导出图表
 python experiments\run_all.py
 ```
-
-## Overleaf 报告编译说明
-
-1. 将 `report/` 目录下的 `main.tex` 和 `figures/` 文件夹打包为 `.zip` 上传至 Overleaf（或新建项目直接上传 `main.tex` 与 `figures/*.pdf`）。
-2. 在 Overleaf 左上角 **Menu -> Compiler** 中将编译器切换为 **XeLaTeX**（以正确编译 `ctexart` 中文排版）。
-3. 点击 **Recompile** 即可生成最终课程项目 PDF 报告。
