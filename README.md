@@ -1,11 +1,11 @@
 # A 股量化组合优化与风险平价求解项目
 
-本项目对应最优化理论与算法课程大作业，完整实现从 A 股真实行情获取、最小二乘风险建模、一阶/二阶与信赖域数值优化求解器、KKT 增广拉格朗日框架到样本外滚动回测的全流程，并配套 Overleaf 可直接编译的 LaTeX 报告源码与高清矢量图。
+本项目对应最优化理论与算法课程大作业，完整实现从 A 股真实行情获取、最小二乘风险建模、一阶/二阶与信赖域数值优化求解器、KKT 增广拉格朗日框架到样本外滚动回测的全流程，并配套高清矢量图。
 
 ## 目录结构
 
 - `data/`：本地缓存的 A 股 ETF 与沪深 300 成分股日线行情 CSV
-- `src/`：核心算法源码（仅基于 `numpy` 与基础线性代数从零手写）
+- `src/`：核心算法源码
   - `data_loader.py`：基于 `akshare` 拉取并缓存 A 股多资产 ETF 与沪深 300 成分股
   - `risk_models.py`：样本协方差、Ledoit-Wolf 解析收缩、岭回归最小二乘因子风险模型
   - `models.py`：Risk Parity 对数障碍凸模型与带约束均值-方差模型（含 KKT 残差计算）
@@ -15,12 +15,12 @@
   - `backtest.py`：样本外月度滚动回测引擎与绩效指标计算
 - `tests/test_solvers.py`：对照 `scipy.optimize` 的全套求解器单元测试
 - `experiments/`：数值实验与论文图表生成脚本
-- `report/`：LaTeX 源码 `main.tex`、实验结果汇总 `all_results.json` 及 `figures/` 矢量图表
+- `report/`：实验结果汇总 `all_results.json` 及 `figures/` 矢量图表
 
 ## 本地复现运行
 
 ```powershell
-# 1. 运行单元测试（验证全部手写算法与 SciPy 基准一致）
+# 1. 运行单元测试（验证全部算法与 SciPy 基准一致）
 python tests\test_solvers.py
 
 # 2. 一键运行全部数值实验与回测并导出图表
